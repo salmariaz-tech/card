@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Husband Love Game ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    padding:20px;
+}
+
+.container{
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:25px;
+    width:95%;
+    max-width:700px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+h1,h2,p{
+    color:white;
+}
+
+button{
+    padding:12px 20px;
+    margin:8px;
+    border:none;
+    border-radius:12px;
+    background:white;
+    color:#ff4d6d;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.secret-btn{
+    background:#6a4c93;
+    color:white;
+}
+
+#final-text{
+    margin-top:20px;
+    color:white;
+    background:rgba(255,255,255,0.15);
+    padding:20px;
+    border-radius:15px;
+    text-align:left;
+    line-height:1.7;
+    white-space:pre-line;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Welcome MUSTANSAR HAYAT 😎❤️</h1>
+<p>Start the Love Test 😄</p>
+
+<div>
+<h2>Q1: DO YOU LOVE ME OR NOT?</h2>
+<button onclick="goodChoice()">YES 🤗</button>
+<button onclick="badChoice()">NO 😬</button>
+</div>
+
+<div>
+<h2>Q2: Sab sy zyada pyar kis sy?</h2>
+<button onclick="badChoice()">Amna 😅</button>
+<button onclick="goodChoice()">Eman 😌❤️</button>
+</div>
+
+<button class="secret-btn" onclick="finalMessage()">Click for Secret Message 💌</button>
+
+<div id="final-text"></div>
+
+</div>
+
+<script>
+function goodChoice(){
+    alert("Good Choice 😍❤️");
+}
+
+function badChoice(){
+    alert("Bad Choice 😏💔");
+}
+
+function finalMessage(){
+document.getElementById("final-text").innerText =
+`I KNOW AP MUJH SY BHOT PYAR KRTY HAN ❤️
+
+and i also love you so much...
+
+ap upset na howa krin,
+ap mujhy upset bilkul bhi achy nai lagty 💕
+
+jab bhi dukhi hon bus yahi socha krin
+ky apki life mn sab sy pyarii cheez already mojood ha 😌❤️`;
+}
+</script>
+
+</body>
+</html>
